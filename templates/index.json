@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "8e052e20-72f0-4cb9-93dd-e19803eab968": {
@@ -7,12 +16,12 @@
           "type": "image",
           "settings": {
             "image_width": "col-md-6",
-            "image": "shopify:\/\/shop_images\/MakerPack_61e9a4ba-8bb8-4854-aa54-878b0c860fef.jpg",
+            "image": "shopify://shop_images/MakerPack_61e9a4ba-8bb8-4854-aa54-878b0c860fef.jpg",
             "heading": "",
             "seo_heading": "h2",
             "enable_text_shadow": false,
             "subheading": "",
-            "link": "shopify:\/\/products\/duplicator-12-230-m2-pro-yumi-laser-la4-la3",
+            "link": "shopify://products/duplicator-12-230-m2-pro-yumi-laser-la4-la3-archive",
             "btn_text": "",
             "outline_button": false,
             "heading_size": "h2",
@@ -36,12 +45,12 @@
           "type": "image",
           "settings": {
             "image_width": "col-md-6",
-            "image": "shopify:\/\/shop_images\/flsun_-_preorder.jpg",
+            "image": "shopify://shop_images/flsun_-_preorder.jpg",
             "heading": "",
             "seo_heading": "h2",
             "enable_text_shadow": false,
             "subheading": "",
-            "link": "shopify:\/\/collections\/flsun-imprimante-ultra-rapide",
+            "link": "shopify://collections/flsun-imprimante-ultra-rapide",
             "btn_text": "",
             "outline_button": false,
             "heading_size": "h2",
@@ -66,12 +75,12 @@
           "disabled": true,
           "settings": {
             "image_width": "col-md-3",
-            "image": "shopify:\/\/shop_images\/Slideshow-Halloween_9a3c2662-20f8-4e9b-bc9b-5872e33fa707.png",
+            "image": "shopify://shop_images/Slideshow-Halloween_9a3c2662-20f8-4e9b-bc9b-5872e33fa707.png",
             "heading": "",
             "seo_heading": "h2",
             "enable_text_shadow": false,
             "subheading": "",
-            "link": "shopify:\/\/collections\/filament-en-stock",
+            "link": "shopify://collections/filament-en-stock",
             "btn_text": "En Savoir Plus",
             "outline_button": false,
             "heading_size": "h5",
@@ -96,12 +105,12 @@
           "disabled": true,
           "settings": {
             "image_width": "col-md-3",
-            "image": "shopify:\/\/shop_images\/carton_8fad0c68-c15a-4862-b2bb-2035bbd721f4.webp",
+            "image": "shopify://shop_images/carton_8fad0c68-c15a-4862-b2bb-2035bbd721f4.webp",
             "heading": "",
             "seo_heading": "h2",
             "enable_text_shadow": false,
             "subheading": "",
-            "link": "shopify:\/\/collections\/filament-en-stock",
+            "link": "shopify://collections/filament-en-stock",
             "btn_text": "En Savoir Plus",
             "outline_button": false,
             "heading_size": "h5",
@@ -126,12 +135,12 @@
           "disabled": true,
           "settings": {
             "image_width": "col-md-3",
-            "image": "shopify:\/\/shop_images\/macaron_-_20.webp",
+            "image": "shopify://shop_images/macaron_-_20.webp",
             "heading": "",
             "seo_heading": "h2",
             "enable_text_shadow": false,
             "subheading": "",
-            "link": "shopify:\/\/collections\/collections-pla-premium-matte-wanhao-v2",
+            "link": "shopify://collections/collections-pla-premium-matte-wanhao-v2",
             "btn_text": "En Savoir Plus",
             "outline_button": false,
             "heading_size": "h5",
@@ -156,12 +165,12 @@
           "disabled": true,
           "settings": {
             "image_width": "col-md-3",
-            "image": "shopify:\/\/shop_images\/Paques_c368ea74-e7cc-4270-a83f-3456a166e217.jpg",
+            "image": "shopify://shop_images/Paques_c368ea74-e7cc-4270-a83f-3456a166e217.jpg",
             "heading": "",
             "seo_heading": "h2",
             "enable_text_shadow": false,
             "subheading": "",
-            "link": "shopify:\/\/collections\/imprimante-vedettes",
+            "link": "shopify://collections/imprimante-vedettes",
             "btn_text": "En Savoir Plus",
             "outline_button": false,
             "heading_size": "h5",
@@ -214,7 +223,7 @@
       "type": "rotating-text",
       "disabled": true,
       "settings": {
-        "text1": "<p>CODE PROMO : -10 % sur les D12 230, 300 et 500 via le code : HAPPY \/\/ -10% sur Filaments, Résines via CODE : DRAGON \/\/ -5% sur les pièces détachées et accessoires CODE : LUNE \/\/ -8% sur la FLSUN V600 via le code : V600 \/\/ -15% sur le Speeder Pad via le code : PAD<\/p>",
+        "text1": "<p>CODE PROMO : -10 % sur les D12 230, 300 et 500 via le code : HAPPY // -10% sur Filaments, Résines via CODE : DRAGON // -5% sur les pièces détachées et accessoires CODE : LUNE // -8% sur la FLSUN V600 via le code : V600 // -15% sur le Speeder Pad via le code : PAD</p>",
         "text2": "",
         "row1_font_family": "--heading-font-family",
         "row2_font_family": "--font-family",
@@ -246,35 +255,35 @@
           "settings": {
             "heading": "",
             "subheading": "Yumi L-A4 Laser",
-            "image": "shopify:\/\/shop_images\/Yumi-LA4.jpg",
-            "link": "shopify:\/\/collections\/laser"
+            "image": "shopify://shop_images/Yumi-LA4.jpg",
+            "link": "shopify://collections/laser"
           }
         },
         "template--15143329169473__7dc43a7c-1876-402d-af4d-ba2d537b81c2-image-1": {
           "type": "image",
           "settings": {
             "heading": "",
-            "subheading": "Duplicator 12 \/ 230",
-            "image": "shopify:\/\/shop_images\/Rose.jpg",
-            "link": "shopify:\/\/collections\/piece-de-rechange-d12"
+            "subheading": "Duplicator 12 / 230",
+            "image": "shopify://shop_images/Rose.jpg",
+            "link": "shopify://collections/piece-de-rechange-d12"
           }
         },
         "template--15143329169473__7dc43a7c-1876-402d-af4d-ba2d537b81c2-image-2": {
           "type": "image",
           "settings": {
             "heading": "",
-            "subheading": "Duplicator 12 \/ 300",
-            "image": "shopify:\/\/shop_images\/D12_300_Pro_Max_1_2_a3c958c0-679c-44dd-9c59-ad7aaf23ec3b.jpg",
-            "link": "shopify:\/\/collections\/piece-de-rechange-d12-300"
+            "subheading": "Duplicator 12 / 300",
+            "image": "shopify://shop_images/D12_300_Pro_Max_1_2_a3c958c0-679c-44dd-9c59-ad7aaf23ec3b.jpg",
+            "link": "shopify://collections/piece-de-rechange-d12-300"
           }
         },
         "template--15143329169473__7dc43a7c-1876-402d-af4d-ba2d537b81c2-image-3": {
           "type": "image",
           "settings": {
             "heading": "",
-            "subheading": "Duplicator 12 \/ 500",
-            "image": "shopify:\/\/shop_images\/W3-DD12500-PRODUAL-5_71ab7c1a-72b0-45ee-b5c0-ede24070c4d3.jpg",
-            "link": "shopify:\/\/collections\/piece-de-rechange-d12-500"
+            "subheading": "Duplicator 12 / 500",
+            "image": "shopify://shop_images/W3-DD12500-PRODUAL-5_71ab7c1a-72b0-45ee-b5c0-ede24070c4d3.jpg",
+            "link": "shopify://collections/piece-de-rechange-d12-500"
           }
         },
         "d3c5f5f3-ad24-4b33-83ce-5928d4be60a1": {
@@ -282,8 +291,8 @@
           "settings": {
             "heading": "",
             "subheading": "Flsun",
-            "image": "shopify:\/\/shop_images\/FLSV400-1.jpg",
-            "link": "shopify:\/\/collections\/flsun-superacer"
+            "image": "shopify://shop_images/FLSV400-1.jpg",
+            "link": "shopify://collections/flsun-superacer"
           }
         },
         "d313ed6b-c207-4e0b-9b92-89d4395e651a": {
@@ -291,8 +300,8 @@
           "settings": {
             "heading": "",
             "subheading": "Bambu Lab",
-            "image": "shopify:\/\/shop_images\/BAMBUX1-CARBON-9.jpg",
-            "link": "shopify:\/\/collections\/pieces-detachees-bambu-lab"
+            "image": "shopify://shop_images/BAMBUX1-CARBON-9.jpg",
+            "link": "shopify://collections/pieces-detachees-bambu-lab"
           }
         },
         "d6fc8b08-a703-4923-9d97-75b1d6dab42c": {
@@ -300,8 +309,8 @@
           "settings": {
             "heading": "",
             "subheading": "Flashforge",
-            "image": "shopify:\/\/shop_images\/FFA5MPRO-2.jpg",
-            "link": "shopify:\/\/collections\/flashforge-5m-5m-pro"
+            "image": "shopify://shop_images/FFA5MPRO-2.jpg",
+            "link": "shopify://collections/flashforge-5m-5m-pro"
           }
         }
       },
@@ -462,7 +471,7 @@
     "custom_liquid_JGKbGw": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<div id=\"notification-container\"><\/div>",
+        "custom_liquid": "<div id=\"notification-container\"></div>",
         "content_alignment": "center",
         "bgcolor": "primary",
         "section_visibility": "always",
